@@ -1,0 +1,1 @@
+This wiki is distributed under [GFDL](https://www.gnu.org/licenses/fdl-1.3.html). Please note that once you edited this wiki, your posting is released under the license.
